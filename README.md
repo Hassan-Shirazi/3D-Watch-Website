@@ -7,7 +7,7 @@ An interactive and modern **3D Watch** showcase built using **HTML**, **CSS**, a
 ## 🌐 Live Demo
 
 🔗 [View Live Website](#)  
-<!-- Replace '#' with your live project link -->
+https://hassan-shirazi.github.io/3D-Watch-Website/
 
 ---
 
@@ -34,5 +34,5 @@ Follow these steps to run the project locally:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Hassan-Shirazi/3D-watch-website.git
+   git clone https://github.com/Hassan-Shirazi/3D-Watch-Website.git
    cd 3d-watch-website
